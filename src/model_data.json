@@ -1,0 +1,167 @@
+{
+  "intercept": 1495907.27,
+  "coefficients": {
+    "YearsOfExperience": 29537.42,
+    "YearsOfExperience_sqrt": 44932.93,
+    "Certifications": 10268.98,
+    "Python": 35980.26,
+    "React": 27348.21,
+    "SQL": 20220.04,
+    "Cloud (AWS/GCP)": 48984.0,
+    "Machine Learning": 73547.58,
+    "Project Management": 36158.84,
+    "DevOps": 48820.65,
+    "UI/UX Design": 42541.87,
+    "Communication": 15044.34,
+    "Product Strategy": 53956.6,
+    "CollegeTier_Tier 1 (Elite)_decayed": 264958.7,
+    "CollegeTier_Tier 2 (High)_decayed": 134788.67,
+    "CollegeTier_Tier 3 (Standard)_decayed": 15132.33,
+    "Internships_decayed": 40852.51,
+    "EducationLevel_Bachelors": -50615.63,
+    "EducationLevel_High School": -90733.9,
+    "EducationLevel_Masters": 10446.37,
+    "EducationLevel_PhD": 130903.16,
+    "JobRole_Data Analyst": -28670.47,
+    "JobRole_Data Scientist": 98489.21,
+    "JobRole_HR Manager": -58748.58,
+    "JobRole_Marketing Specialist": -48796.95,
+    "JobRole_Product Manager": 108395.31,
+    "JobRole_QA Engineer": -37718.08,
+    "JobRole_Sales Executive": -68629.43,
+    "JobRole_Software Engineer": 38074.05,
+    "JobRole_UX Designer": -2395.07,
+    "Industry_Consulting": 57538.2,
+    "Industry_Education": -63746.08,
+    "Industry_FMCG": 37310.3,
+    "Industry_Finance": 16422.52,
+    "Industry_Healthcare": -12948.39,
+    "Industry_Manufacturing": -38919.77,
+    "Industry_Retail": -48510.55,
+    "Industry_Tech": 56413.22,
+    "Industry_Telecom": -3559.45,
+    "Company_Accenture": -1030510.86,
+    "Company_Amazon": 418925.58,
+    "Company_Cognizant": -1060690.58,
+    "Company_Deloitte": 120549.79,
+    "Company_Flipkart": 720862.2,
+    "Company_Goldman Sachs": 921981.65,
+    "Company_Google": 2721452.32,
+    "Company_HDFC Bank": -678457.16,
+    "Company_Hindustan Unilever": 721912.09,
+    "Company_Infosys": -1063614.26,
+    "Company_McKinsey & Co.": 1322188.26,
+    "Company_Microsoft": 2322615.96,
+    "Company_Other (Enterprise)": -959766.42,
+    "Company_Other (Mid-sized)": -1008963.82,
+    "Company_Other (Startup)": -1047800.64,
+    "Company_Reliance Jio": -278324.7,
+    "Company_TCS": -1062909.46,
+    "Company_Wipro": -1079449.94,
+    "LocationTier_Tier 1 (Metro)": 66751.51,
+    "LocationTier_Tier 2 (City)": -13401.96,
+    "LocationTier_Tier 3 (Town)": -53349.55
+  },
+  "metrics": {
+    "r2": 0.9996,
+    "mae": 13027.86,
+    "rmse": 16403.72,
+    "num_samples": 6000,
+    "best_alpha": 0.001
+  },
+  "categorical_mappings": {
+    "EducationLevel": [
+      "Bachelors",
+      "High School",
+      "Masters",
+      "PhD"
+    ],
+    "JobRole": [
+      "Data Analyst",
+      "Data Scientist",
+      "HR Manager",
+      "Marketing Specialist",
+      "Product Manager",
+      "QA Engineer",
+      "Sales Executive",
+      "Software Engineer",
+      "UX Designer"
+    ],
+    "Industry": [
+      "Consulting",
+      "Education",
+      "FMCG",
+      "Finance",
+      "Healthcare",
+      "Manufacturing",
+      "Retail",
+      "Tech",
+      "Telecom"
+    ],
+    "Company": [
+      "Accenture",
+      "Amazon",
+      "Cognizant",
+      "Deloitte",
+      "Flipkart",
+      "Goldman Sachs",
+      "Google",
+      "HDFC Bank",
+      "Hindustan Unilever",
+      "Infosys",
+      "McKinsey & Co.",
+      "Microsoft",
+      "Other (Enterprise)",
+      "Other (Mid-sized)",
+      "Other (Startup)",
+      "Reliance Jio",
+      "TCS",
+      "Wipro"
+    ],
+    "LocationTier": [
+      "Tier 1 (Metro)",
+      "Tier 2 (City)",
+      "Tier 3 (Town)"
+    ],
+    "CollegeTier": [
+      "Tier 1 (Elite)",
+      "Tier 2 (High)",
+      "Tier 3 (Standard)"
+    ]
+  },
+  "skills": [
+    "Python",
+    "React",
+    "SQL",
+    "Cloud (AWS/GCP)",
+    "Machine Learning",
+    "Project Management",
+    "DevOps",
+    "UI/UX Design",
+    "Communication",
+    "Product Strategy"
+  ],
+  "metadata": {
+    "decay_factor": 0.22,
+    "floor": 180000,
+    "skill_alignments": {
+      "Software Engineer": [
+        "React",
+        "Cloud (AWS/GCP)",
+        "DevOps"
+      ],
+      "Data Scientist": [
+        "Python",
+        "Machine Learning",
+        "Cloud (AWS/GCP)"
+      ],
+      "Product Manager": [
+        "Product Strategy",
+        "Project Management"
+      ],
+      "UX Designer": [
+        "UI/UX Design"
+      ]
+    }
+  }
+}
